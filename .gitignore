@@ -1,0 +1,8 @@
+# inputs and outputs stay local
+/data/
+/inputs/
+/work_dirs/
+*.pth
+*.npz
+__pycache__/
+*.py[cod]
